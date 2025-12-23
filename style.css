@@ -1,0 +1,229 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.booking-section {
+  width: 100%;
+  padding: 20px;
+  position: relative;
+  background-color: hsl(270, 20%, 96%);
+  overflow: hidden;
+}
+.container {
+  /* display: flex; */
+  margin: auto;
+  transform: scale(0.8);
+  transform-origin: center;
+  position: relative;
+  width: 90%;
+  display: flex;
+}
+.left-shape {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 600px;
+  width: 230px;
+  background: linear-gradient(135deg, hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+  border-bottom-right-radius: 200px;
+  z-index: 0;
+}
+.right-shape {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  height: 600px;
+  width: 230px;
+  background-color: hsl(270, 36%, 91%);
+  border-top-left-radius: 200px;
+  z-index: 0;
+}
+.phone {
+  background-color: hsl(270, 20%, 96%);
+  border: 10px solid hsl(0, 100%, 100%);
+  border-radius: 20px;
+  padding: 0px 10px;
+  width: 30%;
+  height: 20%;
+  margin-left: 0px;
+  position: relative;
+  z-index: 2;
+}
+.chat-header {
+  background: linear-gradient(135deg, hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+  text-align: center;
+  width: 100%;
+  padding: 20px;
+  color: hsl(0, 100%, 100%);
+  justify-content: center;
+}
+.chat-header img {
+  border-radius: 200%;
+  width: 30px;
+  border: 1px solid hsl(0, 100%, 100%);
+  display: flex;
+  position: relative;
+  top: 30px;
+  left: 40px;
+}
+.chat-header {
+  border-radius: 10px;
+}
+.left-shape {
+  z-index: 0;
+}
+p {
+  color: hsl(270, 7%, 64%);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.dots {
+  display: flex;
+  flex-direction: column;
+}
+.msg-left {
+  background-color: hsl(267, 18%, 90%);
+  color: hsl(276, 55%, 52%);
+  margin-top: 20px;
+  padding: 12px 5px;
+  width: 70%;
+  border-radius: 10px;
+  justify-content: center;
+  text-align: center;
+  font-size: 13px;
+}
+.msg-lefts {
+  background-color: hsl(267, 18%, 90%);;
+  color: hsl(276, 55%, 52%);
+  margin-top: 20px;
+  padding: 10px 5px;
+  font-size: 13px;
+  width: 70%;
+  border-radius: 10px;
+  justify-content: center;
+  text-align: center;
+}
+.dog-images img {
+  margin-top: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  margin-right: 4px;
+}
+.dog-images {
+  display: flex;
+  margin-left: 120px;
+  gap: 15px;
+}
+.msg-text {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(270, 7%, 64%);
+  margin-top: 10px;
+  padding: 10px;
+  width: 60%;
+  border-radius: 10px;
+  margin-left: 120px;
+  text-align: center;
+  font-size: 12px;
+  justify-content: center;
+}
+.texts {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(270, 7%, 64%);
+  margin-top: 10px;
+  padding: 15px;
+  width: 40%;
+  border-radius: 10px;
+  margin-left: 190px;
+  text-align: center;
+  font-size: 12px;
+  justify-content: center;
+}
+.cards {
+  background-color: hsl(267, 18%, 90%);
+  color: hsl(276, 55%, 52%);
+  margin-top: 10px;
+  padding: 15px;
+  width: 70%;
+  border-radius: 10px;
+  margin-right: 210px;
+  text-align: center;
+  font-size: 12px;
+  justify-content: center;
+  max-width: 250px;
+}
+.radio {
+  background: linear-gradient(135deg, hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+  color: hsl(270, 20%, 96%);
+  margin-top: 20px;
+  padding: 15px;
+  width: 80%;
+  border-radius: 9px;
+}
+.walk{
+  margin-left: 75px;
+}
+.radios {
+    background: linear-gradient(135deg,  hsl(293, 100%, 63%),hsl(264, 100%, 61%));
+  color: hsl(270, 20%, 96%);
+  margin-top: 10px;
+  padding: 15px;
+  width: 80%;
+  border-radius: 9px;
+}
+span {
+  margin-left: 50px;
+}
+.message-input {
+  background-color: hsl(0, 100%, 100%);
+  margin-bottom: 20px;
+  margin-top: 20px;
+  border-radius: 30px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.message-input p {
+  font-size: 12px;
+  margin-left: 12px;
+}
+.message-input span {
+  font-size: 12px;
+  color: hsl(0, 100%, 100%);
+  margin-left: 5px;
+}
+.send-btn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 30px;
+  background-color: hsl(271, 36%, 24%);
+}
+.booking {
+  max-width: 450px;
+  font-size: 14px;
+  font-weight: 400;
+  margin-left: 80px;
+  margin-top: 10px;
+}
+.bookings h2 {
+  font-size: 2rem;
+  margin-left: 80px;
+  margin-bottom: 20px;
+  color: hsl(271, 36%, 24%);
+}
+
+.bookings p {
+  color: hsl(270, 7%, 64%);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.bookings {
+  margin-top: 240px;
+  margin-left: 90px;
+}
